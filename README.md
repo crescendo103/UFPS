@@ -114,7 +114,7 @@ Server/
 | 항목 | 링크 |
 |---|---|
 | 🎬 실행 영상 | [YouTube에서 보기](https://youtu.be/ow5NdfHgjn4​)
-| 📄 기술 문서 | [UFPS.pdf](https://github.com/user-attachments/files/35717555/UFPS.pdf)
+| 📄 기술 문서 | [UFPS_기술문서.pdf](https://github.com/user-attachments/files/36526502/UFPS_.pdf)
 
 
 )
